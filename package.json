@@ -29,7 +29,7 @@
     "vue": "3.5.46"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "6.0.11",
+    "@vitejs/plugin-vue": "6.1.0",
     "autoprefixer": "10.7.1",
     "bumpp": "12.3.0",
     "concurrently": "10.0.7",
@@ -38,7 +38,7 @@
     "postcss": "8.5.34",
     "prettier": "3.10.1",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "proto-tailwindcss-clrs": "0.0.588",
+    "proto-tailwindcss-clrs": "0.0.589",
     "tailwindcss": "4.3.5",
     "vite": "8.4.0",
     "yoctocolors": "2.2.0"

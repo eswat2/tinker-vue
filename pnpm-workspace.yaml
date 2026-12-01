@@ -8,4 +8,5 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - proto-tailwindcss-clrs@0.0.588
+  - '@vitejs/plugin-vue@6.1.0'
+  - proto-tailwindcss-clrs@0.0.589
