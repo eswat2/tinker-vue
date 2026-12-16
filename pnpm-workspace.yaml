@@ -8,5 +8,5 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
+  - pinia@4.1.1
   - proto-tailwindcss-clrs@0.0.596
-  - vite@8.4.4
